@@ -1,0 +1,17 @@
+# All Vivado output lands here (build.bat runs Vivado from build/)
+build/
+
+# Vivado clutter, in case it's ever run from the repo root
+*.jou
+*.log
+*.bit
+.Xil/
+clockInfo.txt
+
+# image generator
+image_process/image.mem
+
+# simulation output
+sim/obj_dir/
+*.fst
+
